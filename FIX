@@ -22,7 +22,7 @@ https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w1232196964_b744100_s
 #EXTVLCOPT:http-origin=https://20.detik.com
 #EXTVLCOPT:http-user-agent=VideoPlayer/4.3.0-WITH_ADS Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w1376250147_b744100_sleng.m3u8
+https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8
 
 #EXTINF:-1 tvg-name="tvOne" tvg-logo="https://object-streamo.emonaja.com/img/tvone.png" group-title="Indonesia Channels" server="tvOne",tvOne
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -304,7 +304,7 @@ https://dsgtq5sngxkde.cloudfront.net/jtv/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=25&type=drm&token=KITKATTV
 #EXTINF:-1 tvg-name="" tvg-logo="https://object-streamo.emonaja.com/img/jaktv.png" group-title="Indonesia Channels",JAKTV
-https://dsgtq5sngxkde.cloudfront.net/jaktv/index.m3u8
+https://astatv.karaa.web.id/api/s/23.m3u8
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36
 #EXTVLCOPT:http-referrer=https://oxygentv.id/
@@ -363,7 +363,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h203/index.m3u8
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SurauTV.id@SD" tvg-logo="https://i.imgur.com/CKoxcWL.png" group-title="Indonesia Channels",Surau TV (720p)
-http://ikitv.sqn.at:8000/play/a00l/index.m3u8
+https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
 
 #========================================================================= RELIGI ===============================================================================#
 
@@ -542,7 +542,7 @@ https://dsgtq5sngxkde.cloudfront.net/rockent/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=63&type=drm&token=KITKATTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://dsgtq5sngxkde.cloudfront.net/nick/index.m3u8
+https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 
 #EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_49.png" group-title="Premium Movies" tvg-id="", Nickelodeon
 http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/1179169
@@ -763,6 +763,9 @@ https://dsgtq5sngxkde.cloudfront.net/zeebioskop/index.m3u8
 #EXTINF:-1 group-title="Premium Movies" tvg-id="FashionTV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://i.pinimg.com/564x/26/0d/97/260d9789cdda7b9e85099e80f5ca0a2f.jpg",Fashion TV
 https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
 
+#EXTINF:-1 tvg-id="5493" tvg-name="FASHION TV" tvg-logo="https://astatv.karaa.web.id/logo/5493.png" group-title="Premium Movies",FASHION TV
+http://stream.mcquack.net/287/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Premium Movies",GALAXY MOVIES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=082
@@ -771,15 +774,18 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=082
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ParamountMovieChannel.id" tvg-name="Paramount Movie Channel" tvg-chno="039" group-title="Premium Movies",Paramount Movie Channel
-https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
+https://astatv.karaa.web.id/api/s/6461.m3u8
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 xui-id="24" tvg-id="" tvg-name="IMC" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHluA1IlnLLdXqs2T5kFvRt34DhB_mKrmGPw7qQnvVC1SzYmf3_XYC62uR_RXdU9Nzv-QxWYZYVm04VmoXO_qiBl8a3mvqeFepHKLxjSg2F_WYquv7SldJe7NvK1YYAphdRg2lNpvgZJb0oaZH8A6gGK7SE9Sx-oLPg2UdM9sQ84464IcSRrMNi3EKzEg/s700/IMC.png" group-title="Premium Movies",IMC
 http://xcpro.biz.id:443/play/z0O6XJxomfqqLAzqd6s5w1jLpYLZCy9HUg3y39KmHVE
 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTINF:-1 xui-id="22" tvg-id="" tvg-name="BIOSKOP INDONESIA" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgN89p3g1gutSqqVTtdki2v2eVNNc5MrdT-5XfyrzB_UbGwPET1v0tkE3AwgIzt4erUi7iCHEHTkW2bjyWwLLroPGpADKvddLj_z-npikcrjxgF35UsmSZ8dGTL1CWYhDEWwC0F3R3mexyqeFRPjEiZvrsgrgFlfyuiV8V55qVMtIR4NUPJhyphenhyphen8H9xjD9PA/s700/BioskopIndonesia.png" group-title="Premium Movies",Bioskop Indonesia
-http://xcpro.biz.id:443/play/z0O6XJxomfqqLAzqd6s5wz4rbLhbJNVMEuWpKWkGz4E
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Origin=https://www.cubmu.com&Referer=https://www.cubmu.com/
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=16ce4fb658cf41678c72cca871770da3:95509b2ad660b196310e93a0388a8a6b
+https://cdnjktbpid26.cubmu.com/epyctx01-aaf7e583a80211de0b2b2f9dcbed0bf9/dash/230-Ymlvc2tvcC1pbmRvbmVzaWEtc2N0ZTM1/bioskop-indonesia/live.mpd
 
 #EXTINF:-1 xui-id="25" tvg-id="" tvg-name="WARNER TV" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5AII4mQH6Aou2CFvShEvroLEKgKfij5-cxZzUoPUmquQZRziXGKINRWdftghbQ7y83nbMB3aOEMW_iOJYZlkNObrdCbmZ7vEoX2nW2hNhGlvmiYPyLIvL2PhDIeR-b5cyHHHfPeMWIGJoS5BEQ9Kid7wX6ftk1Je3AEiUf-nGw9D3blNLmbnburNxlHQ/s700/WarnerTV2.png" group-title="Premium Movies",Warner TV
 http://202.150.165.66:8088/play/302-WarnerTV/index.m3u8
