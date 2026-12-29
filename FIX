@@ -13,7 +13,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h06/index.m3u8
 #EXTVLCOPT:http-referer=https://www.cnnindonesia.com/
 #EXTVLCOPT:http-user-agent=t=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
+https://dsgtq5sngxkde.cloudfront.net/trast7/512.m3u8
 
 #EXTINF:-1 tvg-id="trans7.id" tvg-logo="https://object-streamo.emonaja.com/img/trans7.png" group-title="Indonesia Channels",Trans7
 #EXTVLCOPT:http-origin=https://geo.dailymotion.com
@@ -35,6 +35,7 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w1072546480_b744100
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/transtv/index.m3u8
+https://dsgtq5sngxkde.cloudfront.net/trastv/512.m3u8
 
 #EXTINF:-1 tvg-name="tvOne" tvg-logo="https://object-streamo.emonaja.com/img/tvone.png" group-title="Indonesia Channels" server="tvOne",tvOne
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
