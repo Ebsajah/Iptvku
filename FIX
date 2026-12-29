@@ -12,7 +12,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h06/index.m3u8
 #EXTINF:-1 tvg-id="trans7" tvg-logo="https://object-streamo.emonaja.com/img/trans7.png" group-title="Indonesia Channels",Trans7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.m.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/trans7/420.m3u8
+https://dsgtq5sngxkde.cloudfront.net/trans7/512.m3u8
 
 #EXTINF:-1 tvg-id="trans7.id" tvg-logo="https://object-streamo.emonaja.com/img/trans7.png" group-title="Indonesia Channels",Trans7
 #EXTVLCOPT:http-origin=https://geo.dailymotion.com
@@ -21,9 +21,9 @@ https://dsgtq5sngxkde.cloudfront.net/trans7/420.m3u8
 https://live.eu-north-1a.cf.dmcdn.net/sec2(SxexmzXTT0XJhOp7fBJ7dXjtDLow7bdT2lE5b_8UNhalKGVeOm53--TyUsZuAC8Y5Vbl8gLgwzhQ_LCmw2RXZzqzSXxKLYW2Sw2hi6wpQnjvFkFasFLvRzoTVLeeqwqIGwLHEnfMkcB_CCyTLF6Y50UN9zoSc__sDdqYyrD-MNWI4s79gjns_DspU5NMdEB0)/dm/009/3/x8qckyq/d/live-h264-720.m3u8
 
 #EXTINF:-1 tvg-id="transtv" tvg-logo="https://object-streamo.emonaja.com/img/transtv.png" group-title="Indonesia Channels",TransTV
-#EXTVLCOPT:http-referer=https://www.cnnindonesia.com/
+#EXTVLCOPT:http-referer=https://20.detik.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://live.cnnindonesia.com/transtv-sec/smil:transtv.smil/chunklist_w1079583099_b744100_sleng
+https://video.detik.com/transtv-sec/smil:transtv.smil/chunklist_w1079583099_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTg1NzY5Mjk0OTQmd293emF0b2tlbmhhc2g9S0V0SnY0YmR6cXotZENDOTBtVE8tcnJoWk5EVmsyTmhxSXlzaFJCME9CWT0=.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-ttv.png" group-title="Indonesia Channels",TransTV (trial)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
