@@ -29,7 +29,7 @@ https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #https://dsgtq5sngxkde.cloudfront.net/transtv/index.m3u8
-https://dsgtq5sngxkde.cloudfront.net/trastv/512.m3u8
+https://dsgtq5sngxkde.cloudfront.net/transtv/512.m3u8
 
 #EXTINF:-1 tvg-name="tvOne" tvg-logo="https://object-streamo.emonaja.com/img/tvone.png" group-title="Indonesia Channels" server="tvOne",tvOne
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
