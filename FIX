@@ -813,7 +813,7 @@ http://202.150.165.66:8088/play/302-WarnerTV/index.m3u8
 https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8
 
 #EXTINF:-1 tvg-id="nationalgeographic.id" tvg-name="National Geographic" tvg-chno="063" group-title="Knowledge",National Geographic
-http://198.58.104.90:8989/natgeo/index.m3u8
+https://dsgtq5sngxkde.cloudfront.net/natgeo/index.m3u8
 
 #EXTVLCOPT:http-referer=https://www.visionplus.id/
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://www.visionplus.id&referer=https://www.visionplus.id/&user-agent=Vision+/11.3.7 (4.2407240952) Vision+ (Linux;Android 11) ExoPlayerLib/2.19.1
@@ -830,6 +830,9 @@ https://dsgtq5sngxkde.cloudfront.net/natgeo/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=106&type=drm&token=KITKATTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#EXTINF:-1 tvg-id="discovery.id" tvg-name="National Geographic" tvg-chno="063" group-title="Knowledge",Discovery
+https://dsgtq5sngxkde.cloudfront.net/discovery/index.m3u8
+
 #EXTINF:-1 tvg-id="discovery.id" tvg-name="National Geographic" tvg-chno="063" group-title="Knowledge",Discovery
 https://dsgtq5sngxkde.cloudfront.net/discovery/index.m3u8
 
